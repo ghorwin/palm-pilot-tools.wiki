@@ -231,6 +231,24 @@ and step over the first read call, I get 10 bytes. So, it appears to be a timing
 
 ## Using ColdSync
 
+### Building
+
+The code at https://github.com/dwery/coldsync does not build and has quite a few compiler warnings. The first fork 
+https://github.com/hfath/coldsync got rid of quite a few warnings but still didn't build through. So, I forked the 
+code to https://github.com/ghorwin/coldsync and added a patch to get it build from the start.
+
+Procedure:
+```
+# clone my repo fork and change into root dir
+> make   
+# will complain about missing makefile rules, but has created configure script
+> ./configure
+> make
+# change into src dir and there is coldsync
+```
+
+### Running
+
 Now, with some basic understanding, running ColdSync should be possible.
 I created first the following config file `.coldsyncrc`:
 ```
