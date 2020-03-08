@@ -2,6 +2,8 @@ Currently, this wiki page contains my notes on analyzing the pilot-link and cold
 
 ## visor kernel module test
 
+Pluggin in the usb cable with the Palm and running `dmesg`: 
+
 ```
 [ 3029.975367] usb 1-2: new full-speed USB device number 19 using xhci_hcd
 [ 3030.128488] usb 1-2: New USB device found, idVendor=0830, idProduct=0061, bcdDevice= 1.00
@@ -62,8 +64,11 @@ It is currently unclear, when this happens. It occurs while the Palm is in the H
 
 While executing the tool, I'm setting the following environment variables:
 
+
+```
 PILOT_DEBUG = DEV SLP PADP CMP NET SOCK API USER
 PILOT_DEBUG_LEVEL = DEBUG
+```
 
 Now, when starting HotSync on the Palm, while "Listening..." is shown, the following output is received:
 
