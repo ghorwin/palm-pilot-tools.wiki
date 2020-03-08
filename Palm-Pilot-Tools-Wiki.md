@@ -33,8 +33,8 @@ Added myself to group `dialout`.
 
 ## Building pilot-link
 
-Building pilot-link gave compiler warnings. I fixed some of them, ran configure then created a new CMake-based build with only
-a subset of the tools, currently only pilot-dlps.
+pilot-link 0.12.5 currently does not build on Ubuntu 18.04. I fixed some of the problems, then created a new CMake-based build with only
+a subset of the tools, currently only pilot-dlps, and got it to work.
 
 ## Connection test
 
