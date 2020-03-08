@@ -2,6 +2,8 @@ Currently, this wiki page contains my notes on analyzing the pilot-link and cold
 
 ## visor kernel module test
 
+I'm doing my analysis with Linux, on an Ubuntu 18.04 LTS system.
+
 Pluggin in the usb cable with the Palm and running `dmesg`: 
 
 ```
