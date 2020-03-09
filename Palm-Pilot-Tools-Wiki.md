@@ -33,8 +33,13 @@ Added myself to group `dialout`.
 
 ## Building pilot-link
 
-pilot-link 0.12.5 currently does not build on Ubuntu 18.04. I fixed some of the problems, then created a new CMake-based build with only
-a subset of the tools, currently only pilot-dlps, and got it to work.
+The original pilot-link 0.12.5 source won't build on Ubuntu 18.04. I removed the glibtool check in autogen.sh and fixed some compile errors 
+(see commits in archive/pilot-link-0.12.5). Now you can build pilot-link again with:
+
+```bash
+> ./autogen.sh
+> make
+```
 
 ## Connection test
 
